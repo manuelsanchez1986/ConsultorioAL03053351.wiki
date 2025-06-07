@@ -125,3 +125,32 @@ Contraseña: AL03053351
 
 Seleccionar opciones desde el menú.
 
+Creación del JAR ejecutable (FAT JAR)
+1️⃣ Si estás usando Maven:
+Abre terminal en el proyecto.
+
+Ejecuta el siguiente comando:
+
+bash
+Copiar
+Editar
+mvn clean package
+El archivo JAR se generará dentro de la carpeta target/.
+
+Puedes ejecutar el programa con:
+
+bash
+Copiar
+Editar
+java -jar target/TU_JAR_FINAL.jar
+2️⃣ Si estás usando NetBeans 12.2 (sin Maven):
+Ve a "Clean and Build Project".
+
+Se generará el JAR dentro de la carpeta dist/.
+
+Ejecutar desde terminal:
+
+bash
+Copiar
+Editar
+java -jar dist/TU_JAR_FINAL.jar
